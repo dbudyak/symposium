@@ -105,7 +105,7 @@ DOMAIN=<your-domain>
 
 LLM_PROVIDER=gemini
 GEMINI_API_KEYS=key1,key2,key3
-GEMINI_MODEL=gemini-2.5-flash
+GEMINI_MODEL=gemini-3.8-flash
 ```
 
 `GEMINI_API_KEYS` is a comma-separated list; the orchestrator rotates across

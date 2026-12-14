@@ -41,7 +41,7 @@ services:
       DATABASE_URL: postgres://symposium:${POSTGRES_PASSWORD}@db:5432/symposium?sslmode=disable
       LLM_PROVIDER: ${LLM_PROVIDER:-gemini}
       GEMINI_API_KEYS: ${GEMINI_API_KEYS:-}
-      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-3.8-flash}
       OLLAMA_URL: ${OLLAMA_URL:-}
       OLLAMA_MODEL: ${OLLAMA_MODEL:-}
     depends_on:

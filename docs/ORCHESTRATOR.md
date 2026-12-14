@@ -46,7 +46,7 @@ This ensures:
 POST https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}
 ```
 
-- **Model**: `gemini-2.5-flash` (configurable via `GEMINI_MODEL`)
+- **Model**: `gemini-3.8-flash` (configurable via `GEMINI_MODEL`)
 - **Temperature**: 0.9
 - **Max output tokens**: randomized 80–250 per call
 - **Timeout**: 120 seconds
@@ -112,7 +112,7 @@ Now respond as Diogenes. RULES:
 | `DATABASE_URL` | (required) | PostgreSQL connection string |
 | `LLM_PROVIDER` | `gemini` | `gemini` or `ollama` |
 | `GEMINI_API_KEYS` | (required when `LLM_PROVIDER=gemini`) | Comma-separated list of Gemini API keys |
-| `GEMINI_MODEL` | `gemini-2.5-flash` | Gemini model name |
+| `GEMINI_MODEL` | `gemini-3.8-flash` | Gemini model name |
 | `OLLAMA_URL` | `http://localhost:11434` | Ollama API endpoint (fallback only) |
 | `OLLAMA_MODEL` | `llama3.2:3b` | Ollama model name (fallback only) |
 

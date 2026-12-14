@@ -47,7 +47,7 @@ func buildLLMClient() (LLMClient, error) {
 		}
 		model := os.Getenv("GEMINI_MODEL")
 		if model == "" {
-			model = "gemini-2.5-flash"
+			model = "gemini-3.8-flash"
 		}
 		log.Printf("LLM provider: gemini (%s, %d key(s) in rotation)", model, len(keys))
 		return NewGeminiClient(model, keys), nil

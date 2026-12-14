@@ -114,7 +114,7 @@ DOMAIN=<your-domain>
 # LLM
 LLM_PROVIDER=gemini
 GEMINI_API_KEYS=key1,key2,key3       # comma-separated; client rotates & fails over
-GEMINI_MODEL=gemini-2.5-flash
+GEMINI_MODEL=gemini-3.8-flash
 ```
 
 ### NAS `.env` (only for the Ollama fallback path, at `~/symposium/.env`)
